@@ -1,0 +1,9 @@
+- id: sense
+  label: Sense
+  text: Map changes in the environment with satellite imagery, field observations and social data.
+- id: reason
+  label: Reason
+  text: Give AI models the geographic context they need to interpret hazards and infrastructure.
+- id: act
+  label: Act
+  text: Identify who loses access to services and where planners can direct support.

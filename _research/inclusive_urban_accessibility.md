@@ -4,6 +4,8 @@ layout: single-portfolio
 collection: research
 order_number: 6
 pillar: act
+focus: "Urban accessibility"
+summary: "We analyze over a million online reviews to identify barriers that field surveys may miss."
 ---
 
 Traditional accessibility surveys are valuable but expensive and geographically limited. This project uses large-scale online reviews to identify where residents experience persistent barriers across everyday urban services.
@@ -18,4 +20,5 @@ Negative accessibility experiences remain widespread, and perceptions vary with 
 
 ## Related publication
 
-[Toward Satisfactory Public Accessibility: A Crowdsourcing Approach through Online Reviews to Inclusive Urban Design](/files/pdf/research/Inclusive-Urban-Accessibility.pdf){: .btn--research}
+[Journal article](https://doi.org/10.1016/j.compenvurbsys.2025.102329){: .btn--research}
+[PDF](/files/pdf/research/Inclusive-Urban-Accessibility.pdf){: .btn--research}

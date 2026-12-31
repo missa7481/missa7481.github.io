@@ -4,6 +4,8 @@ layout: single-portfolio
 collection: research
 order_number: 7
 pillar: sense
+focus: "Multimodal learning"
+summary: "We compare multilingual accounts and images with seismic observations after earthquakes in California and Japan."
 ---
 
 Rapid earthquake assessment is limited by sparse ground sensors and delayed official reporting. This project investigates whether multimodal, multilingual social-media observations can provide complementary, fine-grained evidence immediately after an event.
@@ -18,4 +20,5 @@ The models show strong potential for event localization and image-text fusion, w
 
 ## Related publication
 
-[A Multimodal, Multilingual, and Multidimensional Pipeline for Fine-Grained Crowdsourcing Earthquake Damage Evaluation](/files/pdf/research/Multimodal-Earthquake-Damage.pdf){: .btn--research}
+
+[Preprint on arXiv](https://arxiv.org/abs/2506.03360){: .btn--research}

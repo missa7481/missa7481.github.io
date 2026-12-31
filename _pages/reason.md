@@ -5,9 +5,9 @@ title: "Reason"
 author_profile: true
 ---
 
-<p class="zm-kicker">02 · REASON</p>
+<p class="zm-research-intro">I study what language models can learn from maps, simulations and planning documents, and how to trace their answers back to the evidence.</p>
 
-<div class="zm-research-intro">Develop grounded and interpretable AI that connects language, geography, knowledge, and system behavior.</div>
+{% assign projects = site.research | where: "pillar", "reason" | sort: "order_number" %}
+{% include research-projects.html projects=projects %}
 
-## Derivative research projects
-<div class="grid__wrapper zm-research-grid">{% assign items = site.research | where:"pillar","reason" | sort:"order_number" %}{% for post in items %}{% include archive-single.html type="grid" %}{% endfor %}</div>
+[All research directions](/research/)

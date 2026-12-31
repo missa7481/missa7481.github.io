@@ -1,0 +1,9 @@
+<div class="zm-research-grid">
+  {% for project in include.projects %}
+  <a class="zm-project" href="{{ project.url | relative_url }}">
+    <span>{{ project.focus }}</span>
+    <h3>{{ project.title }}</h3>
+    <p>{{ project.summary }}</p>
+  </a>
+  {% endfor %}
+</div>

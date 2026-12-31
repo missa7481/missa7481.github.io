@@ -1,0 +1,13 @@
+<svg class="zm-symbol" aria-hidden="true" viewBox="0 0 40 40" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+  {% case include.id %}
+    {% when "sense" %}
+      <circle cx="20" cy="20" r="16"/><ellipse cx="20" cy="20" rx="8" ry="16"/>
+      <path d="M4 20h32M7 11q13 6 26 0M7 29q13-6 26 0M20 4v32"/>
+    {% when "reason" %}
+      <path d="M8 13l16-7 9 16-15 12L8 13l25 9M24 6l-6 28"/>
+      <g fill="white"><circle cx="8" cy="13" r="3.5"/><circle cx="24" cy="6" r="3.5"/><circle cx="33" cy="22" r="3.5"/><circle cx="18" cy="34" r="3.5"/><circle cx="21" cy="18" r="3.5"/></g>
+    {% when "act" %}
+      <path d="M3 13l17-9 17 9-17 9zM3 20l17 9 17-9M3 27l17 9 17-9"/>
+      <circle cx="20" cy="13" r="2" fill="currentColor"/>
+  {% endcase %}
+</svg>

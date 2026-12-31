@@ -5,9 +5,9 @@ title: "Sense"
 author_profile: true
 ---
 
-<p class="zm-kicker">01 · SENSE</p>
+<p class="zm-research-intro">I compare satellite observations with reports from people on the ground to measure environmental change and community response, especially where observations are sparse.</p>
 
-<div class="zm-research-intro">Capture timely human, environmental, and infrastructure signals so complex events can be observed across people, places, and systems.</div>
+{% assign projects = site.research | where: "pillar", "sense" | sort: "order_number" %}
+{% include research-projects.html projects=projects %}
 
-## Derivative research projects
-<div class="grid__wrapper zm-research-grid">{% assign items = site.research | where:"pillar","sense" | sort:"order_number" %}{% for post in items %}{% include archive-single.html type="grid" %}{% endfor %}</div>
+[All research directions](/research/)

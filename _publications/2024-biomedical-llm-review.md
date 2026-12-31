@@ -7,7 +7,9 @@ venue: 'Journal of Healthcare Informatics Research'
 link: 'https://doi.org/10.1007/s41666-024-00171-8'
 pillar: reason
 pub_type: journal
-citation: 'Yu, H., Fan, L., Li, L., Zhou, J., Ma, Z., et al. (2024). Large language models in biomedical and health informatics: A review with bibliometric analysis. <i>Journal of Healthcare Informatics Research</i>, 8, 658–711.'
+authors: 'Yu, H., Fan, L., Li, L., Zhou, J., Ma, Z., Xian, L., Hua, W., He, S., Jin, M., Zhang, Y., Gandhi, A., & Ma, X.'
+journal_info: '8(4), 658–711'
+citation: 'Yu, H., Fan, L., Li, L., Zhou, J., Ma, Z., Xian, L., Hua, W., He, S., Jin, M., Zhang, Y., Gandhi, A., & Ma, X. (2024). Large Language Models in Biomedical and Health Informatics: A Review with Bibliometric Analysis. <i>Journal of Healthcare Informatics Research</i>, 8(4), 658–711.'
 ---
 
 A comprehensive review of LLM applications, collaborations, clinical opportunities, and validation challenges across biomedical and health informatics.

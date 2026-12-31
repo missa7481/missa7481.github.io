@@ -4,18 +4,24 @@ layout: single-portfolio
 collection: research
 order_number: 1
 pillar: reason
+focus: "EMNLP Findings 2026"
+summary: "We connect terrain, weather and infrastructure data to language models that reason about California wildfires."
 ---
 
-This project gives large-language-model agents access to spatial context so they can reason about terrain, infrastructure, communities, and evolving wildfire conditions. It moves agentic AI beyond text-only inference by treating location as a first-class reasoning layer.
+A road, a ridge and the direction of the wind can change which communities a wildfire threatens. A text report alone rarely captures all three.
 
 ## Technical innovation
 
-The framework connects LLM agents with geospatial tools and structured environmental context. Agents can retrieve, compare, and reason over spatial relationships rather than merely attach place names to generic recommendations.
+Our Geospatial Awareness Layer (GAL) turns terrain, infrastructure, weather and population data into structured observations with explicit units. Language model agents can compare day-to-day changes and look for similar historical events.
 
 ## Practical insight
 
-Emergency teams need to turn fragmented reports into location-aware situational intelligence. The work is designed to support more defensible response priorities and clearer geographic evidence during wildfire operations.
+In California wildfire case studies, we examined how agents use local evidence to reason about response priorities. Teams can trace a recommendation back to conditions on the ground and question the assumptions behind it.
 
-## Related publication
+## Paper and code
 
-[Empowering LLM Agents with Geospatial Awareness: Toward Grounded Reasoning for Wildfire Response](/files/pdf/research/Geospatial-LLM-Agents.pdf){: .btn--research}
+Empowering LLM Agents with Geospatial Awareness: Toward Grounded Reasoning for Wildfire Response. *Findings of EMNLP*, 2026.
+
+[ACL Anthology](https://aclanthology.org/2026.findings-emnlp.1461/){: .btn--research}
+[Preprint](https://arxiv.org/abs/2510.12061){: .btn--research}
+[Code on GitHub](https://github.com/defene/GAL){: .btn--research}

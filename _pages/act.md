@@ -5,9 +5,9 @@ title: "Act"
 author_profile: true
 ---
 
-<p class="zm-kicker">03 · ACT</p>
+<p class="zm-research-intro">I use models of behavior, mobility and infrastructure to identify gaps in access and test decisions about public services and safety.</p>
 
-<div class="zm-research-intro">Translate evidence into situational awareness, equitable planning, risk management, and adaptive decisions.</div>
+{% assign projects = site.research | where: "pillar", "act" | sort: "order_number" %}
+{% include research-projects.html projects=projects %}
 
-## Derivative research projects
-<div class="grid__wrapper zm-research-grid">{% assign items = site.research | where:"pillar","act" | sort:"order_number" %}{% for post in items %}{% include archive-single.html type="grid" %}{% endfor %}</div>
+[All research directions](/research/)

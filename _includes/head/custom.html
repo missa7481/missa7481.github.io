@@ -20,7 +20,7 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
 
-<script type="text/x-mathjax-config"> MathJax.Hub.Config({ TeX: { equationNumbers: { autoNumber: "all" } } }); </script>
+{% if page.mathjax or page.collection == "posts" or page.url == "/404.html" %}
 <script type="text/x-mathjax-config">
   MathJax.Hub.Config({
     TeX: {
@@ -36,4 +36,5 @@
 </script>
 <script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML' async></script>
 
+{% endif %}
 <!-- end custom head snippets -->

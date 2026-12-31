@@ -4,6 +4,8 @@ layout: single-portfolio
 collection: research
 order_number: 5
 pillar: sense
+focus: "Crisis communication"
+summary: "We trace how online attention and political identity shaped trust during California wildfires."
 ---
 
 Wildfire communication now unfolds in a digital environment shaped by political identity, engagement ranking, and polarized online communities. This project studies how these structural conditions influence institutional trust during crises.
@@ -18,4 +20,5 @@ Operational agencies and political officials occupy different reputational posit
 
 ## Related publication
 
-[Politicized Attention Shifts Amplify Polarization in the Information Ecosystem during California Wildfires](/files/pdf/research/Wildfire-Information-Ecosystem.pdf){: .btn--research}
+
+[Preprint on arXiv](https://arxiv.org/abs/2603.19536){: .btn--research}

@@ -4,14 +4,22 @@ collection: publications
 permalink: /publication/2026-aaai-semantic-digital-twins
 date: 2026-01-01
 venue: 'AAAI Conference on Artificial Intelligence'
-link: '/files/pdf/research/Semantic-Digital-Twins.pdf'
+venue_short: 'AAAI'
+link: 'https://doi.org/10.1609/aaai.v40i45.41232'
+paperurl: '/files/pdf/research/Semantic-Digital-Twins.pdf'
+code: 'https://github.com/NLi0105/LSDTs4AAAI'
 pillar: reason
 pub_type: ai_conference
 conference_status: accepted
-venue_short: 'AAAI'
-card_summary: 'LLM-augmented semantic digital twins that convert complex planning knowledge into interpretable, adaptive infrastructure decisions.'
-ai_topics: ['LLMs', 'Digital twins', 'Knowledge representation']
-citation: 'Li, N., Ma, Z., Yu, R., & Li, L. (2026). LSDTs: LLM-Augmented Semantic Digital Twins for Adaptive Knowledge-Intensive Infrastructure Planning. <i>AAAI Conference on Artificial Intelligence</i>.'
+display_order: 3
+authors: 'Li, N.†, Ma, Z.†, Yu, R., & Li, L.'
+equal_contribution: true
+card_summary: 'LLMs turn environmental rules and technical guidelines into constraints a digital twin can use to test offshore wind farm plans.'
+citation: 'Li, N., Ma, Z., Yu, R., & Li, L. (2026). LSDTs: LLM-Augmented Semantic Digital Twins for Adaptive Knowledge-Intensive Infrastructure Planning. <i>Proceedings of the AAAI Conference on Artificial Intelligence</i>, 40(45), 38871–38879.'
 ---
 
-An LLM-driven semantic digital-twin architecture that structures regulatory knowledge and supports interpretable, adaptive infrastructure planning.
+{{ page.card_summary }}
+
+Naiyi Li and Zihui Ma contributed equally.
+
+[Code on GitHub]({{ page.code }})

@@ -4,6 +4,8 @@ layout: single-portfolio
 collection: research
 order_number: 3
 pillar: reason
+focus: "EMNLP 2025"
+summary: "What can language models tell us about how people and infrastructure might respond before a disaster?"
 ---
 
 This project explores LLMs as data-driven world models for simulating how communities and infrastructure may experience a disaster before it occurs.
@@ -18,4 +20,5 @@ Pre-event scenarios become more useful when they represent people as more than a
 
 ## Related publication
 
-[LLMs as World Models: Data-Driven and Human-Centered Pre-Event Simulation for Disaster Impact Assessment](/files/pdf/research/LLM-World-Models.pdf){: .btn--research}
+
+[EMNLP 2025 paper](https://aclanthology.org/2025.emnlp-main.153/){: .btn--research}

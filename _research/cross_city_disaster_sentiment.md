@@ -4,6 +4,8 @@ layout: single-portfolio
 collection: research
 order_number: 4
 pillar: sense
+focus: "Disaster informatics"
+summary: "Learning across similar cities helps represent communities that post less often during disasters."
 ---
 
 Social-media models often reproduce urban bias because data-rich cities dominate online discussion while rural and disadvantaged communities remain underrepresented. This project develops a context-sensitive framework for more equitable disaster sentiment understanding.
@@ -18,4 +20,5 @@ Applied to the January 2025 Southern California wildfires, the framework reveals
 
 ## Related publication
 
-[Bridging the Urban Divide: Adaptive Cross-City Learning for Disaster Sentiment Understanding](/files/pdf/research/Cross-City-Disaster-Sentiment.pdf){: .btn--research}
+
+[Preprint on arXiv](https://arxiv.org/abs/2602.14352){: .btn--research}

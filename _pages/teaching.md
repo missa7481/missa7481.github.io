@@ -3,26 +3,23 @@ permalink: /teaching/
 title: "Teaching"
 ---
 
-<p class="zm-kicker">TEACHING & MENTORING</p>
+I teach students to test technical ideas against real decisions, from estimating project risk to interpreting a map of neighborhood heat exposure.
 
-<div class="zm-research-intro">I help students deconstruct complex problems, connect technical ideas to real decisions, and develop confidence through active, project-based learning.</div>
+## Teaching and course design
 
-<div class="zm-focus-grid zm-teaching-grid"><article><span>01</span><h3>Context before concept</h3><p>Anchor theory in real-world applications so difficult methods become meaningful.</p></article><article><span>02</span><h3>Design for interaction</h3><p>Use feedback and responsive instruction to make every student an active participant.</p></article><article><span>03</span><h3>Learn through projects</h3><p>Create open-ended spaces for collaboration, confidence, and discovery.</p></article></div>
+- **New York University** · Instructor, Urban Science PhD Colloquium (2025–2026).
+- **University of Maryland** · Program coordinator for PMI reaccreditation (2024–2025). As a teaching assistant, I worked with more than 300 students in project finance, project management, construction management, and legal aspects of engineering practice.
+- **edX** · Course designer for [Developing the Risk Management Plan with Expert Judgment](https://www.edx.org/learn/engineering/the-university-of-maryland-college-park-developing-the-risk-management-plan-with-expert-judgement), launched in 2022.
 
-## Teaching Assistant (mentored over 300 students)
-- Project Cost Accounting and Finance (ENCE661)
-- Introduction to Project Management (ENCE320)
-- Introduction to Construction Management (ENCE325)
-- Legal Aspects of Architectural and Engineering Practice (ENCE425)
+## Research mentoring
 
-## Course Designer
+- **Emory University** · At the Rollins School of Public Health, I advise undergraduate research on local heat exposure and community health risks around data centers.
+- **New York University** · I have advised doctoral and graduate projects on clean energy adoption, climate and migration, satellite image segmentation, and language models for disaster assessment. Through ARISE, I mentored high school research on the local impacts of coastal protection.
+- **University of Maryland** · I have mentored research on semantic digital twins, hurricane impacts on healthcare, language processing for disaster response, and misinformation during the pandemic.
 
-Edx course: [Developing the Risk Management Plan with Expert Judgement](https://www.edx.org/learn/engineering/the-university-of-maryland-college-park-developing-the-risk-management-plan-with-expert-judgement). 
+## Courses at Maryland
 
-## Mentor 
-- Topic 1: "Impact of hurricanes on healthcare facilities" for one graduate student
-- Topic 2: "The application of natural language processing in natural disasters” for one undergraduate student
-- Topic 3: "Misinformation in pandemic" for one undergraduate student 
-
-
-Central to my teaching and mentoring philosophy is the commitment to fostering inclusive classroom environments that actively embrace diversity and encourage open dialogue. I am dedicated to ensuring that every student, regardless of their background, feels empowered to express their ideas and participate in critical discussions.
+- ENCE661 · Project Cost Accounting and Finance
+- ENCE320 · Introduction to Project Management
+- ENCE325 · Introduction to Construction Management
+- ENCE425 · Legal Aspects of Architectural and Engineering Practice
